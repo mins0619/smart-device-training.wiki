@@ -18,4 +18,26 @@ https://user-images.githubusercontent.com/50876935/225842144-8bffde6d-ed28-4b80-
 --- 
 아래는 실행시킨 해당 코드입니다.
 
+<pre><code>
+// LED를 연결할 핀 번호를 정의합니다.
+const int ledPin = 22;
 
+void setup() {
+  // LED 핀을 출력으로 설정합니다.
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  // LED를 켭니다.
+  digitalWrite(ledPin, HIGH);
+  
+  // 1초간 기다립니다.
+  delay(1000);
+  
+  // LED를 끕니다.
+  digitalWrite(ledPin, LOW);
+  
+  // 1초간 기다립니다.
+  delay(1000);
+}
+</code></pre>
