@@ -10,8 +10,8 @@ https://user-images.githubusercontent.com/50876935/225841949-8174a9d5-c846-4587-
 
 핀 연결 사진
 
+![KakaoTalk_20230317_163752396](https://user-images.githubusercontent.com/50876935/226798173-abb75262-77a0-4d5b-8c13-db5c4e2ca6d1.jpg)
 
-https://user-images.githubusercontent.com/50876935/225842144-8bffde6d-ed28-4b80-aa7b-be7fd3ec3734.mp4
 
 ## 포트 연결은 18번과 (-), 5번과 (-), 8번 14번 저항, 5번 8번에 외부 LED를 각각 연결합니다.
 
