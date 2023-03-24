@@ -1,4 +1,4 @@
-external LED Blink
+외부 LED 점멸 실습
 
 ---
 
