@@ -65,7 +65,7 @@
 
 ![6](https://user-images.githubusercontent.com/50876935/233601711-5849fae6-038e-46f1-91c5-e020017c833a.PNG)
 
-### 3. 좌측에서 gauge 대신 chart를 가져와 연결하고 배포한다.
+3. 좌측에서 gauge 대신 chart를 가져와 연결하고 배포한다.
 
 > 마찬가지로 차트가 잘 출력되면 성공한 것이다.
 
