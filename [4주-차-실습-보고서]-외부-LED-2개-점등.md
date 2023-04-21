@@ -6,7 +6,9 @@ esp32와 외부 LED 2개를 사용하여 실습을 진행
 
 ## 아래와 같이 esp32와 LED를 연결합니다.
 
-<img src="https://user-images.githubusercontent.com/50876935/227450272-5f75074a-a91f-4832-a700-04eee83bebd8.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/50876935/227450272-5f75074a-a91f-4832-a700-04eee83bebd8.png" width="600" height="300">
+<img src="https://user-images.githubusercontent.com/50876935/233582391-a4368d94-9296-477f-99df-b1a35d12d810.png" width="600" height="300">
+
 
 ---
 
