@@ -12,6 +12,8 @@ DHT 11을 읽어서 온도와 습도를 LCD에 출력하기
 
 
 <img src="https://user-images.githubusercontent.com/50876935/229478069-ffa9a19c-6a1f-4bb6-b733-4022d12f7826.jpg" width="600" height="500">
+<img src="https://user-images.githubusercontent.com/50876935/233573935-1d5b6586-a214-4044-92c5-3d3b16627667.png" width="600" height="500">
+
 
 ### 과정
  1. 다음 사진과 같이 esp32와 DHT11을 연결합니다.
@@ -72,6 +74,7 @@ loop() 함수에서는 2초마다 온습도를 측정하여 변수 temp와 hum�
 
 <img src="https://user-images.githubusercontent.com/50876935/229481072-037fd069-5241-44de-888c-0c773e54872f.png" width="700" height="500">
 
+
 온도와 습도가 제대로 출력 될 경우 성공입니다.
 
 ### 실습 1/주의사항
@@ -96,8 +99,9 @@ loop() 함수에서는 2초마다 온습도를 측정하여 변수 temp와 hum�
 <img src="https://user-images.githubusercontent.com/50876935/229651677-d04a0865-33f9-416e-bf4c-d124d20b7dd3.jpg" width="700" height="500">
 
 2. 사진에 맞게 연결합니다.
-<img src="https://user-images.githubusercontent.com/50876935/230552491-bbaf0434-515f-4335-869d-5aad5c7c7e48.jpg" width="700" height="500">
-
+<img src="https://user-images.githubusercontent.com/50876935/230552491-bbaf0434-515f-4335-869d-5aad5c7c7e48.jpg" width="600" height="500">
+<img src="https://user-images.githubusercontent.com/50876935/233575284-4d6666b7-960a-4d34-bc47-9a14569f3f94.png" width="600" height="500">
+![image]()
 
 3. 연결을 완료하면, 다음과 같은 코드를 업로드합니다.
 
