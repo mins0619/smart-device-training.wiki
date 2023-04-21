@@ -11,8 +11,11 @@ https://user-images.githubusercontent.com/50876935/225841949-8174a9d5-c846-4587-
 브래드 보드 가외의 +, - 극은 각 세로 구간마다 공유되고 안의 보드는 가로줄 마다 공유됨.
 
 2. 외부 발광 다이오드 점등시키지
-핀 연결 사진
-![KakaoTalk_20230317_163752396](https://user-images.githubusercontent.com/50876935/226798173-abb75262-77a0-4d5b-8c13-db5c4e2ca6d1.jpg)
+> 핀 연결 사진
+
+<img src="https://user-images.githubusercontent.com/50876935/226798173-abb75262-77a0-4d5b-8c13-db5c4e2ca6d1.jpg" width="600" height="700">
+<img src="https://user-images.githubusercontent.com/50876935/233585581-c98cdb6a-2c52-4f40-8733-d052d8b67cf3.png" width="600" height="700">
+
 
 3. 포트 연결은 18번과 (-), 5번과 (-), 8번 14번 저항, 5번 8번에 외부 LED를 각각 연결합니다.
 
