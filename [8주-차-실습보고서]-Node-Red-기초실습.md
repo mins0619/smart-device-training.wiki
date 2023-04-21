@@ -41,3 +41,18 @@
 
 ![2](https://user-images.githubusercontent.com/50876935/233599592-ea27b162-e420-469b-91a9-7fea1b24b3dc.PNG)
 > node-red로 잘 들어와 졌다면 성공이다.
+
+## 실습 2. 간단한 node-red 실습 진행하기
+
+### 1. 왼쪽 사이드 바에서 inject와 debug를 가져와 연결한다.
+![3](https://user-images.githubusercontent.com/50876935/233599931-e2df2d3d-571e-416a-b5b9-7a56868ba398.PNG)
+
+### 2. 타임스템프(inject)를 클릭하여 timestamp를 string으로 변경한 뒤 메세지 란에 Hello World!를 입력한 뒤 우측 상단 배포 버튼을 클릭한다.
+![image](https://user-images.githubusercontent.com/50876935/233600514-b4343147-e556-4755-bea1-9270e4215b07.png)
+
+### 3. 배포가 완료되면 Helloworld 옆에 있는 버튼을 눌러 debug에서 "Hello World!가 잘 출력 되는지 확인한다."
+![image](https://user-images.githubusercontent.com/50876935/233600867-a5263386-eab1-4385-ac64-4c6f953b432f.png)
+
+## 실습 3. 간단한 차트와 슬라이더 제작해보기
+
+
