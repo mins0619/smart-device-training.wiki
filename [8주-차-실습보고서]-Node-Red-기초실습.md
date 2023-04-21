@@ -50,9 +50,23 @@
 ### 2. 타임스템프(inject)를 클릭하여 timestamp를 string으로 변경한 뒤 메세지 란에 Hello World!를 입력한 뒤 우측 상단 배포 버튼을 클릭한다.
 ![image](https://user-images.githubusercontent.com/50876935/233600514-b4343147-e556-4755-bea1-9270e4215b07.png)
 
-### 3. 배포가 완료되면 Helloworld 옆에 있는 버튼을 눌러 debug에서 "Hello World!가 잘 출력 되는지 확인한다."
+### 3. 배포가 완료되면 Helloworld 옆에 있는 버튼을 눌러 debug에서 "Hello World!"가 잘 출력 되는지 확인한다.
 ![image](https://user-images.githubusercontent.com/50876935/233600867-a5263386-eab1-4385-ac64-4c6f953b432f.png)
 
 ## 실습 3. 간단한 차트와 슬라이더 제작해보기
+
+### 1. 우측상단 메뉴 -> 팔렛트 관리 클릭 후 검색창에 dash라고 입력한 뒤 표시 된 dashboard를 다운로드 한다.
+![4](https://user-images.githubusercontent.com/50876935/233601157-cf91f7ae-2e27-4074-92c6-06241f15b141.PNG)
+
+### 2. 좌측에서 slider와 gauge를 가져와 연결하고 기본 설정으로 완료한 뒤 배포한다.
+![5](https://user-images.githubusercontent.com/50876935/233601576-c9f22398-9717-4f21-ae8d-aab8bb305d7b.PNG)
+
+> 게이지가 잘 출력되면 성공한 것이다.
+![6](https://user-images.githubusercontent.com/50876935/233601711-5849fae6-038e-46f1-91c5-e020017c833a.PNG)
+
+### 3. 좌측에서 gauge 대신 chart를 가져와 연결하고 배포한다.
+> 마찬가지로 차트가 잘 출력되면 성공한 것이다.
+![8](https://user-images.githubusercontent.com/50876935/233601885-89f261c4-ab32-40e6-bfc5-23eae8ccbe27.PNG)
+
 
 
