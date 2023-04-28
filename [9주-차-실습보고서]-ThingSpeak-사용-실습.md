@@ -12,14 +12,13 @@
 
 2. New Channl을 누른다.
 
-![1](https://user-images.githubusercontent.com/50876935/235062191-c33d195a-760a-4649-94c6-04a2946b7e6a.PNG)
+<img src="https://user-images.githubusercontent.com/50876935/235062191-c33d195a-760a-4649-94c6-04a2946b7e6a.PNG" width="600" height="400"/>
 
 3. 실습 환경을 생성하고 저장한다.
 
-![2](https://user-images.githubusercontent.com/50876935/235062311-ecf8f279-7899-4a3d-b938-2973e5637ea3.PNG)
-
+<img src="https://user-images.githubusercontent.com/50876935/235062311-ecf8f279-7899-4a3d-b938-2973e5637ea3.PNG" width="600" height="400"/>
 - 아래 사진처럼 ***Name***과 ***Field1, 2***를 작성한뒤 저장합니다.
 
 4. 저장 후 두 필드를 확인합니다.
-![3](https://user-images.githubusercontent.com/50876935/235062672-fba55b39-16b8-4182-8b5b-cc1c71c5a0fc.PNG)
 
+<img src="https://user-images.githubusercontent.com/50876935/235062672-fba55b39-16b8-4182-8b5b-cc1c71c5a0fc.PNG" width="600" height="400"/>
