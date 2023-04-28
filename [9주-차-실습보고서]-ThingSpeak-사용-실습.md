@@ -45,4 +45,5 @@
 
 3. 업로드가 완료되었다면, ThinkSpeak Field1에서 출력결과가 제대로 나오는지 확인합니다.
 
-![6 1](https://user-images.githubusercontent.com/50876935/235064828-3a452b32-418a-4c94-98a7-96ae465838b9.PNG)
+<img src="https://user-images.githubusercontent.com/50876935/235064828-3a452b32-418a-4c94-98a7-96ae465838b9.PNG" width="1000" height="500"/>
+
