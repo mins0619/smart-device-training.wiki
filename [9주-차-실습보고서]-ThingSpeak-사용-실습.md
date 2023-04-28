@@ -56,3 +56,6 @@
 
 <img src="https://user-images.githubusercontent.com/50876935/235064828-3a452b32-418a-4c94-98a7-96ae465838b9.PNG" width="1000" height="500"/>
 
+## 실습 3. DHT11의 온,습도값을 ThingSpeak에 보내 출력하기
+
+1. 
