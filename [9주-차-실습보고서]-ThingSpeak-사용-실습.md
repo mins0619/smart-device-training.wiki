@@ -1,8 +1,7 @@
 # ThingSpeak 사용 실습
 ###  구현 목표
 	- ThingSpeak 실습 환경을 만들 수 있다.
-    - 임의의 값을 ThingSpeak에 보내 출력할 수 있다.
-	- DHT11의 온,습도값을 ThingSpeak에 보내 출력할 수 있다.
+	- 임의의 값을 ThingSpeak에 보내 출력할 수 있다.
 
 
 ## 실습 1. ThingSpeak 실습 환경을 만들기
@@ -55,7 +54,4 @@
 ### 3. 업로드가 완료되었다면, ThinkSpeak Field1에서 출력결과가 나오는 것을 확인할 수 있습니다.
 
 <img src="https://user-images.githubusercontent.com/50876935/235064828-3a452b32-418a-4c94-98a7-96ae465838b9.PNG" width="1000" height="500"/>
-
-## 실습 3. DHT11의 온,습도값을 ThingSpeak에 보내 출력하기
-
-1. 
+ 
