@@ -22,3 +22,27 @@
 4. 저장 후 두 필드를 확인합니다.
 
 <img src="https://user-images.githubusercontent.com/50876935/235062672-fba55b39-16b8-4182-8b5b-cc1c71c5a0fc.PNG" width="1000" height="500"/>
+
+## 실습 2. 임의의 값을 ThingSpeak에 보내 출력할 수 있다.
+
+1. Ardino IDE을 실행한 뒤 라이브러리 매니저를 실행합니다.
+
+![5](https://user-images.githubusercontent.com/50876935/235063791-09944542-cc60-4d46-ba65-4b7fcfaad1e8.PNG)
+
+- ThingSpeak를 검색하고 ThingSpeak by Math~~ 를 설치합니다.
+
+
+2. Ardino IDE을 실행한 뒤 아래 코드를 입력한 뒤 업로드합니다.
+
+<img src="https://user-images.githubusercontent.com/50876935/235064639-609981d2-4fd6-4010-a88b-887d5022fecb.png" width="1000" height="1200"/>
+
+
+> ssid, password는 Wifi Name과 Wifi Password 입니다.
+> ch1_ID 와 ch1_WriteKey 는 아래 사진을 참고해주세요. <br>
+
+<img src="https://user-images.githubusercontent.com/50876935/235064552-cfe21f5c-23f6-4e41-b2b0-48b525b7f8cb.png" width="1000" height="500"/>
+
+
+3. 업로드가 완료되었다면, ThinkSpeak Field1에서 출력결과가 제대로 나오는지 확인합니다.
+
+![6 1](https://user-images.githubusercontent.com/50876935/235064828-3a452b32-418a-4c94-98a7-96ae465838b9.PNG)
