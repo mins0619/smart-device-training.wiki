@@ -80,7 +80,20 @@
 
 ## 실습 2. DHT11를 WIFI 기능을 활용하여 통신하고 ThinkSpeak에서 출력하기
 
-*** 이 실습은 위 DHT11 기능이 잘 나오는 경우 이어 진행하시면 됩니다. ***
+**이 실습은 위 DHT11 기능이 잘 나오는 경우 이어 진행하시면 됩니다.**
+
+![5](https://github.com/mins0619/smart-device-training/assets/50876935/04ecea1e-a215-41ef-9753-49dc1d673779)
+![6](https://github.com/mins0619/smart-device-training/assets/50876935/f46de58c-872e-452e-a246-dcf495c3b11c)
+
+> 위 코드를 입력한 뒤 실행합니다.
+
+![4](https://github.com/mins0619/smart-device-training/assets/50876935/864d7fac-e97d-4edf-a49a-9d7c3fee46f7)
+
+실행 후 위와 같이 Connecting이 잘 이뤄진 경우 Wifi통신이 시작되면서 온도와 습도가 시리얼 모니터 상으로 출력 되는 것을 확인할 수 있습니다.
+
+### 마지막으로 아래와 같이 ThinkSpeak에서 온도와 습도가 잘 출력 된다면 실습 완료입니다.
+
+https://github.com/mins0619/smart-device-training/assets/50876935/b06441c7-2f76-489d-bdae-1b78ff69544c
 
 
- 
+
