@@ -227,4 +227,3 @@ https://user-images.githubusercontent.com/50876935/229652820-84b79476-7114-4bdd-
 
 - 코드를 적용할 때 "LiquidCrystal_I2C.h" 라이브러리를 다운로드 하였는데도 불구하고 Arduino에서 인식을 하지 못하는 경우가 발생합니다. 
 이때에는 [직접 다운로드(Arduino-LiquidCrystal-I2C-library)](https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library)를 통해 해결이 가능하다.
- 
