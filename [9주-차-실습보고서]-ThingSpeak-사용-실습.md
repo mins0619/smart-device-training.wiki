@@ -55,3 +55,32 @@
 
 <img src="https://user-images.githubusercontent.com/50876935/235064828-3a452b32-418a-4c94-98a7-96ae465838b9.PNG" width="1000" height="500"/>
  
+
+---
+# ThingSpeak 사용 실습
+
+###  구현 목표
+	- DHT를 사용하여 온도와 습도를 thinkspeak에 불러와 나타낼 수 있다.
+
+## 실습 1. DHT11을 통한 온도와 습도 출력이 제대로 이뤄지는지 확인하기
+
+**간단히 설명하기 때문에 자세한 내용이 궁금하시다면 3주 차 실습 내용을 참고해주세요.**
+
+![1](https://github.com/mins0619/smart-device-training/assets/50876935/264316d7-9294-4265-9051-eaae3142f14b)
+
+코드는 3주 차 실습 내용을 참고하였습니다.
+
+<img src="https://github.com/mins0619/smart-device-training/assets/50876935/6d895fbc-78a5-446e-9155-b61af58fe742" width="600" height="400"/>
+
+구체적인 회로 연결은 다음과 같습니다.
+
+![3](https://github.com/mins0619/smart-device-training/assets/50876935/ed118361-51a7-497a-96e9-b0f94c507417)
+
+출력이 잘 되었다면 아래와 같은 메세지가 위 사진처럼 출력 됩니다.
+
+## 실습 2. DHT11를 WIFI 기능을 활용하여 통신하고 ThinkSpeak에서 출력하기
+
+*** 이 실습은 위 DHT11 기능이 잘 나오는 경우 이어 진행하시면 됩니다. ***
+
+
+ 
