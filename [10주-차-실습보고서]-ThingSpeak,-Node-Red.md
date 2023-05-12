@@ -7,7 +7,7 @@
 
 ## 실습 1. DHT11을 통한 온도와 습도 출력이 제대로 이뤄지는지 확인하기
 
-**간단히 설명하기 때문에 자세한 내용이 궁금하시다면 [5주차(DHT 11을 읽어서 온도와 습도를 LCD에 출력하기)](https://github.com/mins0619/smart-device-training/wiki/%5B3%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-%EC%99%B8%EB%B6%80-LED-%EC%A0%90%EB%A9%B8-%EC%8B%A4%EC%8A%B5) 실습 내용을 참고해주세요.**
+**간단히 설명하기 때문에 자세한 내용이 궁금하시다면 [5주차(DHT 11을 읽어서 온도와 습도를 LCD에 출력하기)](https://github.com/mins0619/smart-device-training/wiki/%5B5%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-DHT-11%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%84%9C-%EC%98%A8%EB%8F%84%EC%99%80-%EC%8A%B5%EB%8F%84%EB%A5%BC-LCD%EC%97%90-%EC%B6%9C%EB%A0%A5%ED%95%98%EA%B8%B0) 실습 내용을 참고해주세요.**
 
 ![1](https://github.com/mins0619/smart-device-training/assets/50876935/264316d7-9294-4265-9051-eaae3142f14b)
 
