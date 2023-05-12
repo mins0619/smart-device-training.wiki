@@ -1,4 +1,4 @@
-# ThingSpeak, Node-Red 사용 실습
+# ThingSpeak를 활용하여 온도와 습도를 출력하기
 
 ###  구현 목표
 	- DHT를 사용하여 온도와 습도를 thinkspeak에 불러와 나타낼 수 있다.
