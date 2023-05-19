@@ -6,7 +6,8 @@
     - Node-Red로 전달한 값을 Dashbroad를 통해 나타낼 수 있다.
 
 **Node-Red의 설치 방법이 궁금하시다면 [8주차(Node-Red 기초)](https://github.com/mins0619/smart-device-training/wiki/%5B8%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-Node-Red-%EA%B8%B0%EC%B4%88%EC%8B%A4%EC%8A%B5/_edit) 실습 내용을 참고해주세요.** <br>
-**Node-Red 통신 방식에 대해 궁금하시다면 [10주차(Node-Red로 간단한 서버만들기)][(https://github.com/mins0619/smart-device-training/wiki/%5B8%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-Node-Red-%EA%B8%B0%EC%B4%88%EC%8B%A4%EC%8A%B5/_edit](https://github.com/mins0619/smart-device-training/wiki/%5B10%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-2.-NodeRed%EB%A1%9C-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95)) 실습 내용을 참고해주세요.**
+
+**Node-Red 통신 방식에 대해 궁금하시다면 [10주차(Node-Red로 간단한 서버만들기)](https://github.com/mins0619/smart-device-training/wiki/%5B10%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-2.-NodeRed%EB%A1%9C-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95) 실습 내용을 참고해주세요.**
 
 ## 실습에 들어가기전에 알아보는 HTTP 프로토콜
 <pre>
