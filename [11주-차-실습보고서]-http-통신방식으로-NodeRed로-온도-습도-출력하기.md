@@ -56,7 +56,7 @@ void loop() {
 
 위와 같이 플로우를 구성해줍니다. 
 
-
+> 주의 할 부분은 기본적인 코드 세팅은 전 주와 같으나 Funticon 부분에서 변수 명은 디버그 변수 명과 같아야 한다는 것입니다.
 
 
 
@@ -70,7 +70,7 @@ void loop() {
 const char* ssid = ""; // 당신의 와이파이 이름
 const char* password = ""; // 와이파이 비밀번호
 DHT dht(13, DHT11);
-String serverName = "http://192.168.89.40:1880/update-sensor"; // 아래 설명 1을 참고해주세요.
+String serverName = ""; // 아래 설명을 참고해주세요.
 unsigned long lastTime = 0;
 unsigned long timerDelay = 5000;
 float tem = 0;
@@ -96,8 +96,8 @@ void loop() {
       HTTPClient http;
       hum = dht.readHumidity();
       tem = dht.readTemperature();
-      String tem1 = String(tem); // 수정된 부분
-      String hum1 = String(hum); // 수정된 부분
+      String tem1 = String(tem); // 문법적으로 수정 변수 값을 받아오기 위해서는 형변환이 필요함.
+      String hum1 = String(hum); // 문법적으로 수정
       Serial.print("humidity :");
       Serial.print(hum);
       Serial.print("% ");
@@ -212,4 +212,6 @@ URL은 웹 서버에 요청을 보내기 위해 사용되는 주소로 그중 �
 
 ### 실습결과 영상
 
-https://github.com/mins0619/smart-device-training/assets/50876935/6abc2124-5bca-460d-bfab-ada99485cc16
+
+https://github.com/mins0619/smart-device-training/assets/50876935/937de2dd-0f4a-4ab3-9a32-0ff15fb78dd1
+
