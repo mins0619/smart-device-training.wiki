@@ -155,6 +155,13 @@ Usage 부분에 **노드 구성에 설정된 IP 주소만 포함된다.** 라는
 
 > 해결한 코드 : <code>String serverPath = serverName + "?Temperature=" + String(tem) + "&" + "Humidity=" + String(hum);</code>
 
+이 문제에 대해 알아보면서 **ChatGPT**에게 질문한 결과
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/3f59b25f-9f0f-44b8-a311-c6faae35f460)
+
+URL은 웹 서버에 요청을 보내기 위해 사용되는 주소로 그중 쿼리 파라미터는 URL에 데이터를 전달하기 위해 사용하기 때문에 전달해야하는 값이 여러 개라면 &를 통해 구분해야 하고 전체 URL의 주소 중 ?의 뒷 부분을 쿼리라고 한다는 것을 알게되었다. 
+
+※ 파라미터 : 특정 id나 이름을 가지고 조회할 때 사용
+※ 쿼리 : 어떤 키워드를 검색하거나, 요청을 할 때 필요한 옵션을 전달할 때 사용
 
 ## 실습 결과 확인
 
