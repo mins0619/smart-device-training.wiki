@@ -199,8 +199,14 @@ URL은 웹 서버에 요청을 보내기 위해 사용되는 주소로 그중 �
 
 실습 결과는 다음과 같다.
 
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/52f05993-f9ed-4ec9-924a-cccb4aeb52f5)
+> 시리얼 모니터를 통해 온도와 습도 그리고 http response가 잘 출력되는 것을 확인할 수 있다.
 
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/e2d0ef46-2943-4615-83ad-af2ea9d39158)
+> 노드레드의 디버그를 확인해보면 전체 값과 각각의 값의 메세지가 잘 출력되는 것을 확인할 수 있다.
 
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/7e234b37-6b52-48db-b7d3-e868bf78217b)
+> 대쉬보드에서도 제대로 값을 받아 출력하는 것을 확인할 수 있다.
 
 
 
