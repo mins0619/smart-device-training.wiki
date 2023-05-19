@@ -156,14 +156,52 @@ Usage 부분에 **노드 구성에 설정된 IP 주소만 포함된다.** 라는
 > 해결한 코드 : <code>String serverPath = serverName + "?Temperature=" + String(tem) + "&" + "Humidity=" + String(hum);</code>
 
 이 문제에 대해 알아보면서 **ChatGPT**에게 질문한 결과
+
+
 ![image](https://github.com/mins0619/smart-device-training/assets/50876935/3f59b25f-9f0f-44b8-a311-c6faae35f460)
 
 URL은 웹 서버에 요청을 보내기 위해 사용되는 주소로 그중 쿼리 파라미터는 URL에 데이터를 전달하기 위해 사용하기 때문에 전달해야하는 값이 여러 개라면 &를 통해 구분해야 하고 전체 URL의 주소 중 ?의 뒷 부분을 쿼리라고 한다는 것을 알게되었다. 
 
-※ 파라미터 : 특정 id나 이름을 가지고 조회할 때 사용
+※ 파라미터 : 특정 id나 이름을 가지고 조회할 때 사용 <br>
 ※ 쿼리 : 어떤 키워드를 검색하거나, 요청을 할 때 필요한 옵션을 전달할 때 사용
 
+#### 3. 디버그 메세지에 대한 문제
+
+마지막 문제는 디버그 메세지에 대한 문제였다. 
+
+아래는 문제화면이다.
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/51b0e021-1216-4b52-8716-73569f8a6067)
+
+전체 출력 디버그 메세지를 확인하면 Temperature와 Humidity의 값이 제대로 출력 중인 것을 확인할 수 있는데 Temperature와 Humidity 각각의 디버깅 메세지에는 값이 담겨오지 않는 문제가 발생했다. 이 문제가 왜 해결해야 하는 문제냐면 이 값이 비어서 들어오면 DashBorad로 값이 출력되지 않는다.
+
+아래는 대쉬보드 문제화면 
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/d9c20250-f92e-4d1b-841b-d8b9bc9d063e)
+
+이 문제가 발생하게 되면서 살짝 당황했다. 아두이노에서는 제대로 값이 들어오고 있는 것을 확인할 수 있고 실제로 디버그 메세지에서 값이 잘 전달되는 것을 확인할 수 있는데 어쨰서 값이 각각은 들어오지 않는건지에 대해 당황하면서 변수 명을 수정 해본 결과(잡다한 블럭을 전부 건들여 봤다.....) 블럭에 변수 명이 아니라 오히려 Function의 코드 부분에서 문제를 발견할 수 있었다.  
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/0dee20dd-11d1-4890-a681-c8a252a94943)
+
+보이는 가..?
+<code>msg.payload = msg.payload.humidity;</code> 에서 **humidity** 과 디버그 부분의 **Humidity**의 대문자 명이 같지 않아서 발생하는 문제였다.
+> 허무하다.
+
+따라서 이 부분을 <code>msg.payload = msg.payload.Humidity;</code> 로 변경하면서 문제를 해결했다..
+
+해결 된 화면
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/ec435a1d-1b70-4b40-b460-4fde782f479e)
+
+
 ## 실습 결과 확인
+
+
+실습 결과는 다음과 같다.
+
+
+
+
 
 
 ### 실습결과 영상
