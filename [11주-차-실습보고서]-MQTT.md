@@ -64,3 +64,51 @@ MQTT 클라이언트는 서버부터 MQTT 라이브러리를 실행하는 마이
 
 
 ## 실습 1. MQTT 통신 방식을 활용하여 DHT11의 온습도를 출력하기
+
+
+> DHT11을 통한 온습도 출력에 관한 실습은 이미 앞에서 많이 설명했음으로 궁금하신 내용이 있으시다면 **[5주차(DHT 11을 읽어서 온도와 습도를 LCD에 출력하기)](https://github.com/mins0619/smart-device-training/wiki/%5B5%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-DHT-11%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%84%9C-%EC%98%A8%EB%8F%84%EC%99%80-%EC%8A%B5%EB%8F%84%EB%A5%BC-LCD%EC%97%90-%EC%B6%9C%EB%A0%A5%ED%95%98%EA%B8%B0) 실습 내용**을 참고해주세요.
+
+
+1. 아래 코드를 Arduino에 입력합니다. 
+
+<pre>
+<code>
+#include <EspMQTTClient.h> // PubSubclient 라이브러리를 포함한 ESP32 MQTT Client 라이브러리
+#include <DHT.h> //DHT11 라이브러리
+#define DHTTYPE DHT11 // DHT 센서 타입 정의
+DHT dht(13, DHTTYPE); //DHT 설정 dht( 핀, DHT 종류)
+float temp1,humid1;
+char temp[10]; // temp, humid 를 문자열로 합쳐서 전송하기 위한 변수 정의
+char humid[10];
+EspMQTTClient client(
+"", // SSID(Wifi 이름)
+"", // Wifi PW
+"mqtt-dashboard.com", // MQTT Broker 서버 주소
+"clientId-rwgwXUs8v6", // Client id
+1883 // MQTT port
+);
+void setup()
+{
+Serial.begin(115200); 
+dht.begin();
+client.enableDebuggingMessages(); 
+client.enableLastWillMessage("mytopic/temp", "I am going offline");
+}
+void onConnectionEstablished(){
+}
+void loop() {
+client.loop();
+temp1 = dht.readTemperature(); 
+humid1 = dht.readHumidity(); 
+sprintf(temp, "%.2f" ,dht.readTemperature()); 
+sprintf(humid, "%.2f" ,dht.readHumidity());
+Serial.print(F("Humidity : "));
+Serial.println(humid1);
+Serial.print(F("Temperature : "));
+Serial.println(temp1);
+client.publish("testtopic/temp", temp);
+client.publish("testtopic/humi", humid);
+delay(2000);
+}
+</code>
+</pre>
