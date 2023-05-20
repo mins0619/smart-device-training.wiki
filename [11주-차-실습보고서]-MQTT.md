@@ -111,7 +111,7 @@ Serial.print(F("Temperature : "));
 Serial.println(temp1);
 client.publish("mytopic/temp", temp); 
 client.publish("mytopic/humid", humid); 
-delay(2000);
+delay(); // 문제점 2번
 }
 </code>
 </pre>
@@ -140,4 +140,41 @@ delay(2000);
 4. 만약 MQTT통신이 되고 있다면 아래와 같이 온도와 습도가 정상적으로 출력됩니다.
 
 ![4](https://github.com/mins0619/smart-device-training/assets/50876935/8649a01f-828e-4905-a02c-d679c0f2bdb9)
+
+
+## 문제점 및 해결방안
+
+#### 1. MQTT 통신으로 HiveMQ와 연결되지 않는 경우
+
+실습 코드를 넣고 업로드를 진행하면 HiveMQ에서 실행한 서버와 연결되지 않는 오류가 생기는 경우가 있습니다. 아래 사진처럼 disconnect 에러를 발생시키며, Retrying to connect in 15 seconds.와 같은 재 연결 시도 등도 같이 발생합니다.
+
+![1](https://github.com/mins0619/smart-device-training/assets/50876935/64b2059b-d94d-47be-9e99-a135fc0ccdd4)
+
+**실습을 진행하며 찾은 방법은 다음과 같습니다.**
+
+1. Wifi 변경
+
+실습 환경에 따라 핫스팟으로 wifi를 잡는 경우가 있는데, 원인은 모르겠지만 일부 휴대폰 기종 혹은 갤럭시와 아이폰에 차이에서 어떤 핫스팟 wifi는 되고 어떤 wifi는 연결이 되지않는 상황이 발생했습니다. 따라서 이때는 크게 미련갖지 마시고 다른 와이파이를 채용해보세요. HANSEI-WIFI도 불가능합니다. 추가로 가정용 Wifi는 가능하다는 이야기가 있으니 집에서 실습을 하시는 분들이 계시다면 가정용 Wifi도 이용을 해보시는 것을 권장드립니다.
+
+2. HiveMQ 서버가 너무 빨리 자동으로 disconnent로 바뀌는 경우  
+
+서버를 켜고 나서 Arduino를 통해 정보를 보내면 너무 빨리 HiveMQ 서버가 비연결로 전환되면서 제대로 값이 받아지는지 확인할 수 없는 문제가 발생했다. 진짜 스트레스를 많이 받았는데 의외로 깃헙 Issue에 같은 문제를 겪는 사람이 많은 것을 알게 되었고 한 가지 대안을 얻게 되었는데
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/0b98055b-befc-4714-aed2-2569c7f92813)
+
+아래 사진을 보면 해당 유저는 코드에서 재연결 delay를 짧은 간격으로 설정하면서 이 문제를 해결했다는 내용이다.
+> https://github.com/knolleary/pubsubclient/issues/372
+
+실제로 어느 정도 효과가 있었으니 delay 시간을 너무 길게 잡았다면 짧게 만들어서 해결해보자.
+
+3. HiveMQ 서버로 전송도 되고 서버가 꺼지지도 않는데 값을 못 불러오는 경우
+
+위 실습 과정을 모두 진행하고 모든 세팅을 완료하였는데, 값이 불러와서 대시보드에 표시가 되지않는 경우가 있는데 아래는 제가 해결했던 방법이다.
+
+> 변수 명을 까다롭게 설정
+
+HiveMQ의 성격상 다수의 사용자가 이용하는 서비스이다보니 변수 명이 겹치게 되는 경우 출력이 제대로 이뤄지지 않는 경우가 종종 발생합니다. 따라서 변수 명을 보다 유니크하게 수정하시고 다시 업로드를 해보시는 것을 권해드립니다.
+-> 추가로 아래 사진을 보시면 수동으로 퍼블리시가 가능하도록 되어 있으니 직접 설정하신 변수 명으로 값이 잘 들어가는지 여부도 확인해 보시는 것을 추천합니다.
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/574fee9c-013f-4de0-9990-b19630327f2c)
 
