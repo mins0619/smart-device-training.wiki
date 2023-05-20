@@ -68,6 +68,9 @@ MQTT 클라이언트는 서버부터 MQTT 라이브러리를 실행하는 마이
 
 > DHT11을 통한 온습도 출력에 관한 실습은 이미 앞에서 많이 설명했음으로 궁금하신 내용이 있으시다면 **[5주차(DHT 11을 읽어서 온도와 습도를 LCD에 출력하기)](https://github.com/mins0619/smart-device-training/wiki/%5B5%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-DHT-11%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%84%9C-%EC%98%A8%EB%8F%84%EC%99%80-%EC%8A%B5%EB%8F%84%EB%A5%BC-LCD%EC%97%90-%EC%B6%9C%EB%A0%A5%ED%95%98%EA%B8%B0) 실습 내용**을 참고해주세요.
 
+**[중요]**
+이번 실습은 상당히 통신이 어렵고 난해합니다. 최대한 이 실습 보고서를 보시는 분들이 성공할 수 있도록 적었으니 꼭꼭 **문제점 및 해결방안**을 읽어주세요.
+
 
 1. 아래 코드를 Arduino에 입력합니다. 
 
@@ -83,9 +86,9 @@ char humid[10];
 EspMQTTClient client(
 "", // SSID(Wifi 이름)
 "", // Wifi PW
-"mqtt-dashboard.com", // MQTT Broker 서버 주소
-"clientId-rwgwXUs8v6", // Client id
-1883 // MQTT port
+"mqtt-dashboard.com", // MQTT Broker 서버 주소 ⓐ
+"", // Client id ⓑ
+1883 // MQTT port ⓒ
 );
 void setup()
 {
@@ -106,9 +109,35 @@ Serial.print(F("Humidity : "));
 Serial.println(humid1);
 Serial.print(F("Temperature : "));
 Serial.println(temp1);
-client.publish("testtopic/temp", temp);
-client.publish("testtopic/humi", humid);
+client.publish("mytopic/temp", temp); 
+client.publish("mytopic/humid", humid); 
 delay(2000);
 }
 </code>
 </pre>
+
+해당 코드를 Arduino에 입력 후 업로드 하기 전에 아래 사이트에 접속합니다.
+> https://www.hivemq.com/demos/websocket-client/
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/6d92f597-7e74-456f-85fc-ba54a741de57)
+
+- 코드에서 ⓐ는 위 사진의 Host, ⓑ는 clientID, ⓒ는 port를 나타냅니다. 해당하는 부분의 내용을 코드에 입력해주세요.
+
+- 이후 connect 버튼을 클릭하면 사진처럼 연결되며 버튼이 disconnect로 변경됩니다.
+
+2. 코드를 수정했다면 업로드 후 시리얼 모니터에서 MQTT와 제대로 통신이 진행되는지 확인합니다.
+
+![5](https://github.com/mins0619/smart-device-training/assets/50876935/e598d6bb-5a04-4e00-b7cc-4a09317e9c1f)
+
+- 온도와 습도의 값이 잘 출력되는지 여부와 값이 MQTT << 정보 형태로 출력이 전송이 잘 이루어 지는지 확인하시면 됩니다. (사진에 testtopic/temp와 test../humi는 실습 중 오류 해결을 위해 임의로 변환한 변수 명으로 위 코드와 다른 부분은 무시하셔도 됩니다.)
+
+3. 전송이 확인된다면 홈페이지로 돌아와 Subscriptions에서 Add New Topic 버튼을 클릭 후 아래 처럼 사진 처럼 입력합니다. 
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/dde3bfd3-bb32-449a-88af-e366a6652a29)
+
+- 위 코드에 <code> client.publish("이안에 있는 변수 명", temp); </code> 부분에 적으신 변수 명을 적으시면 되고 Qos는 2로 설정하시면 됩니다. 
+
+4. 만약 MQTT통신이 되고 있다면 아래와 같이 온도와 습도가 정상적으로 출력됩니다.
+
+![4](https://github.com/mins0619/smart-device-training/assets/50876935/8649a01f-828e-4905-a02c-d679c0f2bdb9)
+
