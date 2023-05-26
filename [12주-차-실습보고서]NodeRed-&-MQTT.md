@@ -100,3 +100,7 @@ delay(5000);
 
 
 ## 결과 영상
+
+https://github.com/mins0619/smart-device-training/assets/50876935/e392df18-3978-473c-8ddc-600a5e730c40
+
+
