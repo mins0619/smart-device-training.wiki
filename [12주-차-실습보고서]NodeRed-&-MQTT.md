@@ -86,7 +86,7 @@ delay(5000);
 
 ![image](https://github.com/mins0619/smart-device-training/assets/50876935/4e26b1b1-eccf-43d4-960e-886039bae7dc)
 
-> WIFI 연결 ok 이루 mqtt << 방식으로 온도와 습도가 넘어가는 것을 확인
+> WIFI 연결 ok 및 mqtt << 방식으로 온도와 습도가 넘어가는 것을 확인
 
 ![image](https://github.com/mins0619/smart-device-training/assets/50876935/9b91a582-4783-4e0f-9993-bc4a103da44f)
 
