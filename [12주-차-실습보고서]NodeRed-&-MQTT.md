@@ -82,8 +82,19 @@ delay(5000);
 - client Push에 Node-Red에서 설정한 변수 명과 동일하게 세팅
 - 포트는 1883으로 설정
 
-## 실습 3. Debug Meg 확인과 DashBoard로 온도, 습도 출력
+## 실습 결과
 
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/4e26b1b1-eccf-43d4-960e-886039bae7dc)
+
+> WIFI 연결 ok 이루 mqtt << 방식으로 온도와 습도가 넘어가는 것을 확인
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/9b91a582-4783-4e0f-9993-bc4a103da44f)
+
+> MQTT 접속 여부 및 Debug에서 온도와 습도가 넘어오는지 확인
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/91307214-4d27-47cc-aeef-0c23c9fb6fea)
+
+> DashBoard 에서 Gauge로 온도와 습도가 잘 출력되는지 확인
 
 ## 문제점 및 해결방법
 
