@@ -431,3 +431,7 @@ void loop() {
 ![image](https://github.com/mins0619/smart-device-training/assets/50876935/bfb00ce8-6ccd-4469-9b00-a200a2eabf41)
 
 ### 실습 3. 결과 영상
+
+
+https://github.com/mins0619/smart-device-training/assets/50876935/f77e247d-dbea-4dd6-936a-096c61752e9b
+
