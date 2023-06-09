@@ -277,6 +277,10 @@ void setup(){ // 서버 구동 코드
 void loop(){ }
 ```
 
+### BootStarp
+코드 디자인에 사용.. 추후 내용수정
+
+
 ### 코드 업로드 후 변경된 이미지 확인
 
 ![0609-3](https://github.com/mins0619/smart-device-training/assets/50876935/0dc760f8-17d3-4151-9449-b629b772e07e)
