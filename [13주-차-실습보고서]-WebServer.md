@@ -1,10 +1,16 @@
 # WebServer
 
 ###  구현 목표
+    - 동기처리와 비동기 처리에 대해 이해할 수 있다.
 	- Web Server 서버를 제작한 뒤 DHT 11의 값을 불러온다.
     - 완성된 Web Server를 꾸며본다.
     - Web Server에서 esp32의 외부 LED를 제어할 수 있다.
 
+## 동기 처리(Synchronous) vs 비동기 처리(Asynchronous)
+
+![비동기처리_-002](https://github.com/mins0619/smart-device-training/assets/50876935/06cfb288-21b4-45ac-9755-6a28b4252ada)
+
+> 위는 한장으로 요약정리한 동기 처리와 비동기 처리의 차이점.
 
 ## 실습 1. HTTP Server 생성 및 DHT11 값 불러오기
 
