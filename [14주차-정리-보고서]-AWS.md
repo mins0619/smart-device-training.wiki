@@ -276,3 +276,13 @@ static const char AWS_CERT_PRIVATE[] PROGMEM = R"KEY(
   - THINGNAME의 경로 설정 오류, 인증서 파일 수정문제, WIFI 자체 문제 등 여러가지를 고려하였으나
   - 깃허브 Issue를 통해 찾아본 결과 사례는 존재하나 해결책이 없음
 
+
+> 따라서 해당 실습을 중단하게 되었음. 다만 방학 중 해결을 위한 공부를 진행하면서 실습을 마무리하고자 함.
+
+## 참고
+
+https://velog.io/@cheesam31/ESP32-with-AWS-IoT-2-#3-esp32-code-uploading
+
+https://how2electronics.com/connecting-esp32-to-amazon-aws-iot-core-using-mqtt/
+
+https://catalog.us-east-1.prod.workshops.aws/v2/workshops/5b127b2f-f879-48b9-9dd0-35aff98c7bbc/module1
