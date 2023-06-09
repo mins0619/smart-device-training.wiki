@@ -283,6 +283,7 @@ void loop(){ }
 ### 실습 전 설정
 > 외부 LED 2개 설정에 대한 내용은 **[4주차(외부 LED 2개 점등)](https://github.com/mins0619/smart-device-training/wiki/%5B4%EC%A3%BC-%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-%EC%99%B8%EB%B6%80-LED-2%EA%B0%9C-%EC%A0%90%EB%93%B1) 실습 내용**을 참고
 
+> LED는 22번과 23번을 사용함. 사용 환경에따라 사용되는 LED는 다를 수 있으니 값을 수정해서 사용 요망.
 
 ```
 #include <WiFi.h>
