@@ -4,7 +4,8 @@
 	- Web Server 서버를 제작한 뒤 DHT 11의 값을 불러온다.
     - 완성된 Web Server를 꾸며본다.
     - Web Server에서 esp32의 외부 LED를 제어할 수 있다.
- 
+
+
 ## 실습 1. HTTP Server 생성 및 DHT11 값 불러오기
 
 ```
@@ -90,6 +91,9 @@ void loop(){
 ![0609-2](https://github.com/mins0619/smart-device-training/assets/50876935/c5c4ffce-f562-4b29-905d-c68e37a73a91)
 
 ## 실습 2. 완성된 기능의 디자인을 변경하기
+
+> 라이브러리에서 ESPAsyncWebSrv.h를 설치 -> 설치시 하위 설치 필요 기능들이 나오면 모두 설치
+>> Async와 같은 비동기처리 방식에 대한 내용은 위에서 다루고 있으니 참고
 
 ```
 #include "WiFi.h"
