@@ -7,7 +7,7 @@
     - Web Server에서 esp32의 외부 LED를 제어할 수 있다.
 
 ## 동기 처리(Synchronous) vs 비동기 처리(Asynchronous)
-<img src="https://github.com/mins0619/smart-device-training/assets/50876935/06cfb288-21b4-45ac-9755-6a28b4252ada" width="600" height="600">
+<img src="https://github.com/mins0619/smart-device-training/assets/50876935/06cfb288-21b4-45ac-9755-6a28b4252ada" width="500" height="500">
 
 > 위는 한장으로 요약정리한 동기 처리와 비동기 처리의 차이점.
 
@@ -180,7 +180,38 @@ void loop(){
 ## 실습 2. 완성된 기능의 디자인을 변경하기
 
 > 라이브러리에서 ESPAsyncWebSrv.h를 설치 -> 설치시 하위 설치 필요 기능들이 나오면 모두 설치
->> Async와 같은 비동기처리 방식에 대한 내용은 위에서 다루고 있으니 참고
+>> 이번 실습에서 디자인을 위해 Bootstrap을 사용
+>>> 실습2 코드의 Async와 같은 비동기처리 방식에 대한 내용은 위에서 다루고 있으니 참고
+
+### BootStarp
+<img src="https://have-been.com/img/posts/008/01.jpg" width="400" height="400">
+
+#### BootStarp이란?
+
+> 웹사이트 개발 프레임워크로 영어로는 FrameWork로 <strong>"부트스트랩은 HTML, CSS, JS 도우미."</strong>라 생각하면 됨.
+
+
+> 무엇을 도와줄까?
+<strong>코딩의 양을 줄여줌.</strong> 웹페이지 제작 시 가장 많이 사용되는 CSS, JS 파일을 미리 만들어놓고 다운로드 또는 CDN 방식으로 링크해서 사용
+
+![image](https://github.com/mins0619/smart-device-training/assets/50876935/724ad4e4-cb34-4472-a88a-b2cadfab63d3)
+
+위 처럼 <link> 방식 및 다운로드를 통하여 이용하게 됨.
+
+#### BootStarp의 특징
+- 반응형 디자인 가능 (사전에 정의된 CSS 클래스를 통해 다양한 화면 크기에 맞는 웹 페이지 제작)
+- CSS 컴포넌트를 통한 기능 구성 (사전에 정의된 버튼, 폼, 요소, 알림 등의 다양한 UI를 쉽게 구성가능)
+- JavaScript 플러그인 (모달, 드롭다운, 슬라이더 등의 기능을 사용가능)
+
+#### BootStarp의 장점
+- 빠른 개발 (Bootstrap은 사전에 정의된 스타일과 컴포넌트를 제공)
+- 크로스 브라우징 지원 (주요 브라우저와의 호환성이 뛰어나며, 크로스 브라우징 문제를 최소화하여 동일한 사용자 경험 제공)
+- 커뮤니티와 문서화 (매우 활발한 개발자 커뮤니티와 잘 정리된 문서, 오류 및 문제 발생지 지원에 용의)
+
+<strong>더 자세한 내용이 알고싶다면</strong> **[BootStrap 공식문서](https://getbootstrap.kr/docs/5.2/getting-started/introduction/) 를 참고해주세요.**
+
+
+> 아래는 해당 방식으로 BootStarp의 Card 예제를 사용하여 온습도 디자인을 수정한 코드
 
 ```
 #include "WiFi.h"
@@ -363,9 +394,6 @@ void setup(){ // 서버 구동 코드
 
 void loop(){ }
 ```
-
-### BootStarp
-코드 디자인에 사용.. 추후 내용수정
 
 
 ### 코드 업로드 후 변경된 이미지 확인
