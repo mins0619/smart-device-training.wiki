@@ -7,10 +7,91 @@
     - Web Server에서 esp32의 외부 LED를 제어할 수 있다.
 
 ## 동기 처리(Synchronous) vs 비동기 처리(Asynchronous)
-
-![비동기처리_-002](https://github.com/mins0619/smart-device-training/assets/50876935/06cfb288-21b4-45ac-9755-6a28b4252ada)
+<img src="https://github.com/mins0619/smart-device-training/assets/50876935/06cfb288-21b4-45ac-9755-6a28b4252ada" width="600" height="600">
 
 > 위는 한장으로 요약정리한 동기 처리와 비동기 처리의 차이점.
+
+### 동기식 처리
+> 먼저 시작된 작업이 끝날 때까지 다른 작업을 시작하지 않고 대기 후 작업이 완료되면 새로운 작업을 시작하는 처리방식
+
+<Strong>동기식 처리의 장점</Strong>
+
+- 1. 단순성 (비동기식 처리 구조에 비해 간단한 작성 및 작업의 순서를 직관적으로 파악가능)
+- 2. 예측가능성 (순차적으로 진행되면서 예측이 가능하므로 디버깅과 코드 유지보수 용의)
+- 3. 오버헤드의 최소화 (비동기식 처리의 경우 오버헤드를 가질 수 있지만 동기식은 해당 없음)
+- 4. 호환성 (일부 라이브러리는 비동기 처리를 지원하지 않지만 동기식으로 처리가 가능)
+
+### 비동기식 처리
+> 먼저 실행된 작업이 끝나는 것을 기다리지 않고 다음 작업을 수행하면서 한 번에 여러 작업을 진행하는 처리방식
+
+<Strong>비동기식 처리의 장점</Strong>
+
+- 1. 응답 대기 시간 최소화 (네트워크 요청에 따른 파일 로딩 등의 작업 시간 최소화)
+- 2. 차단되는 작업 회피 
+- 3. 외부 자원활용에 용의 (서버에서 데이터 요청 혹은 파일 로딩 작업과 같은 외부 작업을 백그라운드에서 처리 가능)
+- 4. 병렬 처리 (작업 분산으로 인한 전체적 성능 향상)
+- 5. 비동기 이벤트 처리 (예상할 수 없는 시점에 발생하는 이벤트 처리에 용의)
+
+### 간단한 예제로 살피는 동기식과 비동기식 코드의 차이점 
+
+```
+// 동기식 처리 예제
+function fetchData() {
+  return "This is the fetched data.";
+}
+
+function getData() {
+  const data = fetchData();
+  console.log(data);
+  console.log("Data fetched successfully.");
+}
+
+getData();
+console.log("Fetching data...");
+```
+> 코드 설명
+
+fetchData함수는 데이터 반환, getData함수는 데이터를 받아 출력.
+코드를 실행하면 위부터 순차적으로 실행되면서 "Fetching data...", "This is the fetched data."와 "Data fetched successfully." 가 차례대로 출력
+
+```
+// 비동기식 처리 예제
+function fetchData() {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      const data = "This is the fetched data.";
+      resolve(data);
+    }, 2000);
+  });
+}
+
+async function getData() {
+  try {
+    const data = await fetchData();
+    console.log(data);
+    console.log("Data fetched successfully.");
+  } catch (error) {
+    console.log(error);
+  }
+}
+
+getData();
+console.log("Fetching data...");
+```
+
+> 코드 설명
+
+fetchData 함수는 2초 후에 프로미스를 이행 및 이행된 데이터를 반환함. 
+getData함수는 async으로 선언 후 await을 사용하여 프로미스가 이행될 때 까지 대기
+데이터를 성공적으로 받을 경우 데이터 및 메세지 출력, 에러 발생의 경우 catch에서 이를 처리
+이 코드를 실행할 경우 "Fetching data..." 출력 및 2초후 "This is the fetched data."와 "Data fetched successfully." 가 출력됨.
+<Strong>이는 async, await이 비동기 작업을 동기식으로 처리하면서 await 이후로 차단되어 데이터를 받을 때 까지 기다리기 때문</Strong>
+
+> 종합적으로 비교하자면
+>> 비동기 코드는 가독성과 오류 처리를 향상시키며, 유연한 비동기 작업 조합이 가능 동기 코드는 단순성, 예측 가능성, 성능 오버헤드 최소화, 호환성 등의 장점을 가짐.
+>>> 결론적으로는 프로젝트에 요구사항 및 개발자의 취향에 따라 사용하는 것이 바람직함.
+
+
 
 ## 실습 1. HTTP Server 생성 및 DHT11 값 불러오기
 
