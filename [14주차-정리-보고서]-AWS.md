@@ -162,7 +162,7 @@ void messageHandler(char* topic, byte* payload, unsigned int length)
  
   StaticJsonDocument<200> doc;
   deserializeJson(doc, payload);
-  const char* message = doc["message"];
+  const char* message = doc["minssage"];
   Serial.println(message);
 }
  
