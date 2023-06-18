@@ -223,3 +223,5 @@ static const char AWS_CERT_PRIVATE[] PROGMEM = R"KEY(
 https://yejin0509.github.io/2023-06-07-week15/
 https://yejin0509.github.io/2023-06-14-week15-2/
 https://velog.io/@markyang92/AWS-IoT-Core-IoT-Core-%EC%83%9D%EC%84%B1-node-red-%EC%97%B0%EB%8F%99
+
+// 교수님 한 학기동안 고생하셨습니다!
